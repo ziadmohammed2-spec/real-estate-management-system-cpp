@@ -1,0 +1,26 @@
+# Build output
+bin/
+build/
+out/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+# Compiler and linker files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.user
+.DS_Store
+Thumbs.db

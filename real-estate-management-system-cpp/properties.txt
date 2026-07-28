@@ -1,0 +1,4 @@
+PROPERTY_ID,TYPE,LOCATION,PRICE,STATUS,OWNER_ID
+1,Villa,Cairo,3000000,Available,1
+2,Apartment,Giza,1500000,Available,3
+3,Shop,Alexandria,900000,Available,1
